@@ -38,7 +38,6 @@ The selection applied in this analysis is based on [this paper](http://cms-resul
 
 Channel | HLT path
 --- | ---
-e + jets | HLT_Ele23_WPLoose_Gsf_v*
 $\mu$ + jets | HLT_IsoMu18_v*
 
 ### Basic selection
