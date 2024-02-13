@@ -13,7 +13,6 @@ Some important (CMS Internal) links:
 
 Dataset | Int. Lumi pb-1 | Global Tag | Links | Processed 
 -- | -- | -- | -- | --
-/SingleElectron/Run2015D-08Jun2016-v1 | 2256.38 | 76X_dataRun2_v15 | [1](https://opendata.cern.ch/record/24120) | No 
 /SingleMuon/Run2015D-16Dec2015-v1 | 2256.38 |  76X_dataRun2_16Dec2015_v0 | [1](https://opendata.cern.ch/record/24119) | No
 
 ### Simulations
