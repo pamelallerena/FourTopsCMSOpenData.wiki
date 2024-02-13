@@ -54,7 +54,6 @@ At least 6 PF AK4 jets pT ≥ 30 GeV | both | High jet multiplicity in tttt sign
 At least 2 medium CSVv2 tagged jets (Jet_btagCSVV2 > 0.8) | both | High b-jet multiplicity in both tt and tttt
 
 ## Analyzer
-*February - April 2023*
 
 The analysis code for muons and electrons was executed, taking into account the event and trigger selection. The expected outcome consists of histograms representing the event selection. These notebooks can be found in the current Notebook folder. As for the CMS Publication, a few modifications have been made:
 
@@ -71,7 +70,6 @@ The analysis code for muons and electrons was executed, taking into account the 
 In general, we strongly suggest participating in the CMS Open Data Workshop, as it serves as a valuable guide throughout the analysis. You can find more details here: https://cms-opendata-workshop.github.io/2022-08-01-cms-open-data-workshop/.
 
 ## BDT 
-*May 2023*
 
 Regarding the BDT (Boosted Decision Tree), our goal is to incorporate variables that can aid in creating a discriminant capable of distinguishing between the background (tt) and the tttt signal.
 
